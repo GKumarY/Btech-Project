@@ -1,0 +1,230 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+}
+
+body::before {
+    content: "Ankit Mishra"; /* Watermark text */
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-30deg); /* Rotate diagonally */
+    font-size: 120px; /* Increase size */
+    font-weight: bold; /* Make it bold */
+    color: rgba(0, 0, 0, 0.05); /* More transparent */
+    z-index: 9999;
+    white-space: nowrap; /* Prevent text wrapping */
+    pointer-events: none; /* Ensure it doesn't interfere */
+    user-select: none; /* Prevent text selection */
+}
+
+.container {
+    max-width: 800px;
+    margin: 20px auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+h1, h2 {
+    text-align: center;
+    color: #333;
+}
+
+.profile {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.profile-info {
+    margin-top: 10px;
+}
+
+.profile-info p {
+    font-size: 18px;
+    color: #555;
+}
+
+.create-post {
+    margin-top: 30px;
+}
+
+.create-post form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.create-post textarea {
+    width: 80%;
+    height: 100px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.create-post input, .create-post button {
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+.create-post button {
+    background-color: #007BFF;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.create-post button:hover {
+    background-color: #0056b3;
+}
+
+.user-posts {
+    margin-top: 40px;
+}
+
+.user-posts .post {
+    margin-bottom: 20px;
+    background-color: #f1f1f1;
+    padding: 15px;
+    border-radius: 8px;
+    position: relative;
+    border: 1px solid #ddd;
+}
+
+.user-posts .post img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+.like-btn, .dislike-btn {
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-size: 25px;
+    margin-right: 5px;
+}
+
+.like-btn i, .dislike-btn i {
+    color: #555;
+    font-size: 35px;
+    transition: color 0.3s ease;
+}
+
+.like-btn span, .dislike-btn span {
+    font-size: 1em;
+    margin-left: 5px;
+}
+
+.like-btn.active i {
+    color: green;
+}
+
+.dislike-btn.active i {
+    color: red;
+}
+
+.delete-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #444444;
+    text-decoration: none;
+    background-color: transparent;
+    border: none;
+    text-shadow: 0 0 3px #444444, 0 0 3px #444444; 
+    transition: font-size 0.3s ease;
+
+}
+
+.delete-btn:hover {
+    cursor: pointer;
+    font-size: 28px;
+    text-shadow: 0 0 5px #444444, 0 0 8px #444444;
+}
+.user-posts img {
+    width: 100%; /* Makes the image take the full width of its container */
+    height: 100vh; /* Ensures the image takes the full height of the viewport */
+    object-fit: cover; /* Ensures the image covers the entire space without distortion */
+    display: block; /* Removes any extra spacing */
+    border-radius: 8px; /* Optional: Adds rounded corners for better aesthetics */
+}
+
+.logout {
+    background-color: #007BFF;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 16px;
+    padding: 5px;
+    border: none;
+    display: inline-block;
+    text-align: center;
+}
+
+.logout:hover {
+    background-color: #0056b3;
+}
+.description{
+    padding-top: 8px;
+    font-size: 20px;
+}
+textarea{
+    font-size: 20px;
+}
+
+
+.container {
+    max-width: 800px;
+    margin: 20px auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    position: relative; /* So the search bar stays inside */
+}
+
+.search-container {
+    position: absolute; /* Stay inside .container */
+    top: 10px;
+    right: 10px;
+}
+
+.search-container form {
+    display: flex;
+    align-items: center;
+    background: #fff;
+    border-radius: 20px;
+    padding: 5px 10px;
+    border: 1px solid #ccc;
+}
+
+.search-container input {
+    border: none;
+    outline: none;
+    padding: 5px;
+    width: 150px;
+}
+
+.search-container button {
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-size: 18px;
+}
+
